@@ -1,0 +1,26 @@
+body {
+    font-size: 3em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(22, 22, 22);
+    color: whitesmoke;
+    text-align: center;
+}
+
+input[type="checkbox"] {
+    background-color: rgb(22, 22, 22);
+    width: 40px;
+    height: 40px;
+}
+
+button {
+    font-size: 1em;
+    font-weight: 650;
+    border-radius: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(40, 40, 40);
+    color: whitesmoke;
+}
+
+.clickable {
+    cursor: pointer;
+}
